@@ -1,0 +1,7 @@
+Manufacturer: HuiZhou Haopinying Electronic Technology Co., LTD
+Brand: VICMILE
+Nominal Voltage: 3.7V
+Minimum Recommended Voltage: 3.2V
+Capacity: 800mAh
+Chemistry: Lithium Polymer
+Barcode: X0032U9IH7
